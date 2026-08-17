@@ -3,7 +3,7 @@ from datetime import datetime
 books=[]
 
 def load_data():
-    file=open(r"D:\projects\project 2\Books.json","r")
+    file=open(r"Books.json","r")
     books=json.load(file)
     file.close()
     return books
@@ -11,7 +11,7 @@ def load_data():
 books=load_data()
 
 def save_data():
-    file=open(r"D:\projects\project 2\Books.json","w")
+    file=open(r"Books.json","w")
     json.dump(books,file)
     file.close()
 
@@ -479,5 +479,3 @@ def main():
 
 
 main()
-
-print(books)
